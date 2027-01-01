@@ -1,0 +1,26 @@
+
+# Deep Learning
+
+## Definition
+Deep Learning (DL) is a subset of Machine Learning that uses multi-layer neural networks to learn from large amounts of data.
+
+## Important Concepts
+
+### 1. Artificial Neural Networks (ANN)
+Inspired by the structure of the human brain.
+
+### 2. Convolutional Neural Networks (CNN)
+Used mainly for image and video recognition.
+
+### 3. Recurrent Neural Networks (RNN)
+Used for sequential data.
+
+### 4. Transformers
+Used in modern language models.
+
+## Applications of Deep Learning
+- Face recognition
+- Speech recognition
+- Natural Language Processing
+- Medical image analysis
+- Autonomous vehicles
