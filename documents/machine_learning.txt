@@ -1,0 +1,26 @@
+
+# Machine Learning
+
+## Definition
+Machine Learning (ML) is a subset of Artificial Intelligence that enables computers to learn from data and improve their performance without being explicitly programmed.
+
+## Types of Machine Learning
+
+### 1. Supervised Learning
+- Uses labelled data.
+- Examples: Spam detection and house price prediction.
+
+### 2. Unsupervised Learning
+- Uses unlabelled data.
+- Example: Customer segmentation and clustering.
+
+### 3. Reinforcement Learning
+- Learns through rewards and penalties.
+- Examples: Games and robotics.
+
+## Applications of Machine Learning
+- Spam detection
+- Recommendation systems
+- Fraud detection
+- Image recognition
+- Predictive analysis
