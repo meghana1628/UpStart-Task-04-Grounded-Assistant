@@ -1,0 +1,30 @@
+
+# Artificial Intelligence
+
+## Definition
+Artificial Intelligence (AI) is a branch of computer science that focuses on creating machines that can perform tasks that normally require human intelligence.
+
+## Capabilities of AI
+- Learning
+- Problem-solving
+- Decision-making
+- Speech recognition
+- Understanding natural language
+
+## Types of AI
+1. Narrow AI
+2. General AI
+3. Super AI
+
+## Applications of AI
+- Healthcare
+- Education
+- Banking
+- Transportation
+- Customer support
+
+## Examples of AI
+- Virtual assistants
+- Chatbots
+- Recommendation systems
+- Self-driving technology
